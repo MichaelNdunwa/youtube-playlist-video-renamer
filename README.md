@@ -1,4 +1,5 @@
 # YouTube Playlist Video Renamer
+<img width="914" height="956" alt="image" src="https://github.com/user-attachments/assets/8792638a-03ba-4ddd-996e-8a61874fc564" />
 
 A Python utility that:
 - Fetches exact video titles from a YouTube playlist using the YouTube Data API
