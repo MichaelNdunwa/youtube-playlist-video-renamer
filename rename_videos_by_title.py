@@ -8,10 +8,10 @@ from get_playlist_video_names import get_playlist_video_names
 # ===========================================
 # YOUTUBE_PLAYLIST_URL = "https://youtube.com/playlist?list=PLZPZq0r_RZOOkUQbat8LyQii36cJf2SWT&si=ZvKcrVCzW1txs3u6"
 PLAYLIST_ID = "PLZPZq0r_RZOOkUQbat8LyQii36cJf2SWT" # Playlist ID extracted from the URL, replace as needed
-LOCAL_VIDEO_DIR = "/mnt/c/Users/x/Videos/python videos - Copy" # Directory containing local video files
+LOCAL_VIDEO_DIR = "/mnt/c/Users/x/Videos/python videos" # Directory containing local video files
 
 VIDEO_EXTENSIONS = {".mp4", ".mkv", ".avi", ".mov"}
-SIMILARITY_THRESHOLD = 0.9
+SIMILARITY_THRESHOLD = 0.9 # Adjust this threshold as needed for matching sensitivity (0 to 1)
 
 def sanitize_filename(name):
     """Remove characters invalid in Windows filenames"""
